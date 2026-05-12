@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "688cf4bfff524fa5",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b725fa3464d327b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "af662e3552da93cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Study/_Study_MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_Study_MOC"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1f1e430cb0b2a28a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee818b9a2f64a7f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "574344de656683fc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "de4915b30823c755",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:link",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "680dc2ca9048f533",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "45cac9e8cd650cea",
+    "type": "split",
+    "children": [
+      {
+        "id": "77bed4510c04e09c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c5a7eb9f7b4d4b1d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02_Study/06_MediaArt/TouchDesigner/터치 디자이너 기본용어 및 단축키.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "터치 디자이너 기본용어 및 단축키 의 백링크"
+            }
+          },
+          {
+            "id": "2660e249fdd091c5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "bf1e23a0a35e4bf2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "80f4948909010f43",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "bfaa824020b5261b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "af662e3552da93cb",
+  "lastOpenFiles": [
+    "02_Study/06_MediaArt/_MediaArt_MOC.md",
+    "00_Study",
+    "02_Study/06_MediaArt/TouchDesigner/top/MovieFilein.md",
+    "02_Study/06_MediaArt/TouchDesigner/top/moviefilein_normal.png",
+    "02_Study/06_MediaArt/TouchDesigner/top/moviefilein.png",
+    "02_Study/06_MediaArt/TouchDesigner/top/스크린샷 2026-05-12 오후 3.47.11.png",
+    "02_Study/06_MediaArt/TouchDesigner/top/스크린샷 2026-05-12 오후 4.00.46.png",
+    "02_Study/06_MediaArt/TouchDesigner/top/TOP.md",
+    "02_Study/06_MediaArt/TouchDesigner.canvas",
+    "02_Study/06_MediaArt/TouchDesigner/top",
+    "02_Study/06_MediaArt/TouchDesigner/개념/Channel.md",
+    "02_Study/06_MediaArt/TouchDesigner/개념",
+    "02_Study/06_MediaArt/TouchDesigner/플래그/Lock.md",
+    "02_Study/06_MediaArt/TouchDesigner/플래그/플래그.md",
+    "02_Study/06_MediaArt/TouchDesigner/플래그/플래그.png",
+    "02_Study/06_MediaArt/TouchDesigner/플래그/스크린샷 2026-05-11 오후 12.23.15.png",
+    "02_Study/06_MediaArt/TouchDesigner/터치 디자이너 기본용어 및 단축키/터치 디자이너 기본용어 및 단축키.md",
+    "02_Study/06_MediaArt/TouchDesigner/터치 디자이너 기본용어 및 단축키.md",
+    "02_Study/06_MediaArt/TouchDesigner/플래그.md",
+    "02_Study/06_MediaArt/TouchDesigner/플래그",
+    "02_Study/07_Graphic/용어.canvas",
+    "02_Study/06_MediaArt/무제.canvas",
+    "02_Study/07_Graphic/Clamp.md",
+    "02_Study/07_Graphic",
+    "02_Study/04_Cpp/_Cpp_MOC.md",
+    "02_Study/_Study_MOC.md",
+    "01_Link/MediaArt/TouchDesigner/링크.md",
+    "01_Link/MediaArt/TouchDesigner",
+    "02_Study/06_MediaArt/TouchDesigner/터치 디자이너 기본용어 및 단축키/img_viewer.png",
+    "02_Study/06_MediaArt/TouchDesigner/터치 디자이너 기본용어 및 단축키",
+    "02_Study/06_MediaArt/images",
+    "스크린샷 2026-05-07 오후 5.22.39.png",
+    "02_Study/06_MediaArt/TouchDesigner",
+    "01_Link/3D/_Link_3D.md",
+    "무제 1.canvas",
+    "README.md",
+    "99_Attachments",
+    "04_Todolist/_Todolist_MOC.md",
+    "03_Project/_Project_MOC.md",
+    "02_Study/02_3D/Shader/_Shader_MOC.md",
+    "02_Study/02_3D/ThreeJS/_ThreeJS_MOC.md",
+    "02_Study/01_Frontend/React/_React_MOC.md",
+    "02_Study/01_Frontend/NextJS/_NextJS_MOC.md",
+    "02_Study/05_Unreal/_Unreal_MOC.md",
+    "02_Study/03_Python/_Python_MOC.md",
+    "02_Study/02_3D/_3D_MOC.md",
+    "02_Study/01_Frontend/_Frontend_MOC.md",
+    "무제.canvas",
+    "무제 3.canvas",
+    "무제 2.canvas"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"9bafdf8f51c1f872","type":"file","file":"02_Study/06_MediaArt/TouchDesigner/플래그/플래그.md","x":-1320,"y":-1420,"width":640,"height":760},
+		{"id":"87cbd13750bbbde9","type":"file","file":"02_Study/06_MediaArt/TouchDesigner/플래그/Lock.md","x":-680,"y":-600,"width":860,"height":420},
+		{"id":"e208a3fe634c1b00","type":"file","file":"02_Study/06_MediaArt/TouchDesigner/터치 디자이너 기본용어 및 단축키/터치 디자이너 기본용어 및 단축키.md","x":-2280,"y":-1420,"width":860,"height":1780},
+		{"id":"258a62e3c667919d","x":-2800,"y":-1240,"width":400,"height":242,"type":"file","file":"02_Study/06_MediaArt/TouchDesigner/개념/Channel.md"}
+	],
+	"edges":[
+		{"id":"052502ace96fa098","fromNode":"9bafdf8f51c1f872","fromSide":"bottom","toNode":"87cbd13750bbbde9","toSide":"left"}
+	]
+}
